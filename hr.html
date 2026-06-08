@@ -1,12 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Timesheet Approval Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>hello</h1>
-    
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Timesheet Portal</h2>
+
+        <button class="active">+ New Timesheet</button>
+
+        <ul>
+            <li>My Timesheets</li>
+            <li>Approval Dashboard</li>
+        </ul>
+
+        <div class="bottom-menu">
+            <p>Support</p>
+            <p>Sign Out</p>
+        </div>
+    </div>
+
+    <div class="main">
+
+        <h1>Approval Dashboard</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Pending Review</h3>
+                <p>24</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Hours</h3>
+                <p>960</p>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <th>Period</th>
+                <th>Employee Name</th>
+                <th>Project</th>
+                <th>Hours</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Oct 1 - Oct 15</td>
+                <td>Sarah Jenkins</td>
+                <td>Project Apollo</td>
+                <td>80</td>
+                <td><span class="pending">Pending</span></td>
+            </tr>
+
+            <tr>
+                <td>Oct 1 - Oct 15</td>
+                <td>Marcus Chen</td>
+                <td>Q4 Marketing</td>
+                <td>82.5</td>
+                <td><span class="pending">Pending</span></td>
+            </tr>
+
+            <tr>
+                <td>Oct 1 - Oct 15</td>
+                <td>Elena Rostova</td>
+                <td>Internal R&D</td>
+                <td>72</td>
+                <td><span class="returned">Returned</span></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+
 </body>
 </html>
